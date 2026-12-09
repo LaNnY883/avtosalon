@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Тест-драйв — Автосалон «Стрела»</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header><div class="wrap top">
+  <a class="logo" href="index.html">Стрела</a>
+  <nav aria-label="Основное меню">
+    <a href="index.html">Главная</a><a href="catalog.html">Каталог</a><a href="credit.html">Кредит</a>
+    <a href="testdrive.html">Тест-драйв</a><a href="contacts.html">Контакты</a>
+  </nav>
+</div></header>
+
+<main class="wrap"><section class="block"><h2>Запись на тест-драйв</h2>
+<div class="panel"><form id="tForm" novalidate>
+  <label>Автомобиль<select id="tCar"></select></label>
+  <label>Имя и фамилия<input id="tName" autocomplete="name"><span class="err" id="eName"></span></label>
+  <label>Телефон<input id="tPhone" type="tel" autocomplete="tel" placeholder="+7 900 123-45-67"><span class="err" id="ePhone"></span></label>
+  <label>Дата<input id="tDate" type="date"><span class="err" id="eDate"></span></label>
+  <button class="btn" type="submit">Записаться</button>
+</form>
+<div class="result" id="tResult" aria-live="polite"></div></div></section></main>
+<footer><div class="wrap">© 2026 Автосалон «Стрела». Цены на сайте условные.
+<p><a href="catalog.html">Каталог</a><a href="credit.html">Кредит</a><a href="testdrive.html">Тест-драйв</a><a href="contacts.html">Контакты</a></p></div></footer>
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

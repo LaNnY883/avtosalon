@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Каталог — Автосалон «Стрела»</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header><div class="wrap top">
+  <a class="logo" href="index.html">Стрела</a>
+  <nav aria-label="Основное меню">
+    <a href="index.html">Главная</a><a href="catalog.html">Каталог</a><a href="credit.html">Кредит</a>
+    <a href="testdrive.html">Тест-драйв</a><a href="contacts.html">Контакты</a>
+  </nav>
+</div></header>
+
+<main class="wrap"><section class="block"><h2>Каталог автомобилей</h2>
+<div class="filters">
+  <label>Поиск<input id="search" type="search" placeholder="Например, Camry"></label>
+  <label>Марка<select id="brand"><option value="">Все</option></select></label>
+  <label>Кузов<select id="body"><option value="">Все</option></select></label>
+  <label>Цена до: <span id="priceVal"></span><input id="maxPrice" type="range" min="1000000" step="50000"></label>
+</div>
+<p class="meta" id="count" aria-live="polite"></p>
+<div class="grid" id="grid"></div></section></main>
+<div class="modal" id="modal" role="dialog" aria-modal="true"><div class="box" id="modalBody"></div></div>
+<footer><div class="wrap">© 2026 Автосалон «Стрела». Цены на сайте условные.
+<p><a href="catalog.html">Каталог</a><a href="credit.html">Кредит</a><a href="testdrive.html">Тест-драйв</a><a href="contacts.html">Контакты</a></p></div></footer>
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

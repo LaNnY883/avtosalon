@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Кредит — Автосалон «Стрела»</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header><div class="wrap top">
+  <a class="logo" href="index.html">Стрела</a>
+  <nav aria-label="Основное меню">
+    <a href="index.html">Главная</a><a href="catalog.html">Каталог</a><a href="credit.html">Кредит</a>
+    <a href="testdrive.html">Тест-драйв</a><a href="contacts.html">Контакты</a>
+  </nav>
+</div></header>
+
+<main class="wrap"><section class="block"><h2>Кредитный калькулятор</h2>
+<div class="panel"><form id="creditForm" onsubmit="return false">
+  <label>Автомобиль<select id="cCar"></select></label>
+  <label>Стоимость, ₽<input id="cPrice" type="number" min="0"></label>
+  <label>Первый взнос, ₽<input id="cDown" type="number" min="0"></label>
+  <label>Срок, лет<input id="cTerm" type="number" min="1" max="7" value="5"></label>
+  <label>Ставка, % годовых<input id="cRate" type="number" min="0" step="0.1" value="9.9"></label>
+</form>
+<div class="result show" id="cOut" aria-live="polite"></div></div></section></main>
+<footer><div class="wrap">© 2026 Автосалон «Стрела». Цены на сайте условные.
+<p><a href="catalog.html">Каталог</a><a href="credit.html">Кредит</a><a href="testdrive.html">Тест-драйв</a><a href="contacts.html">Контакты</a></p></div></footer>
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
